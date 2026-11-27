@@ -1,0 +1,29 @@
+# Dependencies and build output
+node_modules/
+.wrangler/
+*.log
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Internal notes for AI / maintainer — NOT committed
+context.md
+
+# Findings / proofs-of-concept — NOT committed (dev output)
+docs/
+
+# Working scripts/data (live-crawl scrapes, verify harness, batches) — kept on
+# disk so they survive /tmp auto-deletion, but NOT committed
+tools/cookie.txt
+
+# Legacy SkillRack content from the original project. The LeetCode build only
+# uses the userscript and the DuckDuckGo proxy.
+solutions/
+tools/
+document.md
+kill.txt
+skill.md
+solutions-server.js
